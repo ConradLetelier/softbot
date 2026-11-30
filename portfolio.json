@@ -74,14 +74,8 @@
         }
     },
     "bollinger_reversion": {
-        "cash": 1254.817565986514,
+        "cash": 2085.735065986514,
         "positions": {
-            "ABB.ST": {
-                "shares": 1,
-                "buy_price": 915.4000244140625,
-                "high_price": 915.4000244140625,
-                "buy_time": "2026-10-15 17:50"
-            },
             "SAND.ST": {
                 "shares": 2,
                 "buy_price": 333.8999938964844,
@@ -109,7 +103,7 @@
         }
     },
     "macd_momentum": {
-        "cash": 648.5286230504518,
+        "cash": 583.675559085608,
         "positions": {
             "SBB-B.ST": {
                 "shares": 458,
@@ -123,22 +117,22 @@
                 "high_price": 325.70001220703125,
                 "buy_time": "2026-11-26 18:10"
             },
-            "HM-B.ST": {
-                "shares": 5,
-                "buy_price": 184.14999389648438,
-                "high_price": 184.14999389648438,
-                "buy_time": "2026-11-26 18:10"
-            },
             "ABB.ST": {
                 "shares": 1,
                 "buy_price": 808.4000244140625,
                 "high_price": 808.4000244140625,
                 "buy_time": "2026-11-27 17:53"
+            },
+            "ATCO-A.ST": {
+                "shares": 5,
+                "buy_price": 190.14999389648438,
+                "high_price": 190.14999389648438,
+                "buy_time": "2026-11-30 20:53"
             }
         }
     },
     "small_cap_volatility": {
-        "cash": 1181.4697630596168,
+        "cash": 183.76169080257478,
         "positions": {
             "INVE-B.ST": {
                 "shares": 2,
@@ -163,6 +157,12 @@
                 "buy_price": 48.2599983215332,
                 "high_price": 48.2599983215332,
                 "buy_time": "2026-10-22 18:21"
+            },
+            "SBB-B.ST": {
+                "shares": 388,
+                "buy_price": 2.565000057220459,
+                "high_price": 2.565000057220459,
+                "buy_time": "2026-11-30 20:53"
             }
         }
     }
