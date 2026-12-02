@@ -7669,3 +7669,18 @@
 2026-12-02 05:27:46,920 [INFO] [*] Checking for live news...
 2026-12-02 05:27:51,913 [ERROR] HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: FING-B.ST"}}}
 2026-12-02 05:27:52,099 [ERROR] $FING-B.ST: No data found, symbol may be delisted
+2026-12-02 14:15:46,359 [INFO] [*] Loaded strategy: sma_trend
+2026-12-02 14:15:46,366 [INFO] [*] Loaded strategy: news_sentiment
+2026-12-02 14:15:46,367 [INFO] [*] Loaded strategy: rsi_reversion
+2026-12-02 14:15:46,368 [INFO] [*] Loaded strategy: bollinger_reversion
+2026-12-02 14:15:46,369 [INFO] [*] Loaded strategy: macd_momentum
+2026-12-02 14:15:46,369 [INFO] [*] Loaded strategy: small_cap_volatility
+2026-12-02 14:15:46,370 [INFO] [*] Starting daily technical analysis...
+2026-12-02 14:15:47,433 [INFO] [-] [sma_trend] SOLD INVE-B.ST
+2026-12-02 14:15:49,462 [INFO] [+] [sma_trend] BOUGHT 5 ATCO-A.ST
+2026-12-02 14:15:50,276 [ERROR] HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: FING-B.ST"}}}
+2026-12-02 14:15:50,449 [ERROR] $FING-B.ST: No data found, symbol may be delisted
+2026-12-02 14:15:50,700 [INFO] [*] Daily analysis complete.
+2026-12-02 14:15:50,701 [INFO] [*] Checking for live news...
+2026-12-02 14:15:55,029 [ERROR] HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: FING-B.ST"}}}
+2026-12-02 14:15:55,170 [ERROR] $FING-B.ST: No data found, symbol may be delisted
