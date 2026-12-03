@@ -74,14 +74,8 @@
         }
     },
     "bollinger_reversion": {
-        "cash": 2085.735065986514,
+        "cash": 2775.4065903395417,
         "positions": {
-            "SAND.ST": {
-                "shares": 2,
-                "buy_price": 333.8999938964844,
-                "high_price": 333.8999938964844,
-                "buy_time": "2026-11-18 16:58"
-            },
             "BETCO.ST": {
                 "shares": 17,
                 "buy_price": 57.900001525878906,
