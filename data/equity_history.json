@@ -1548,5 +1548,10 @@
         "timestamp": "2026-12-07 21:28",
         "strategy": "sma_trend",
         "value": 5319.43
+    },
+    {
+        "timestamp": "2026-12-08 20:03",
+        "strategy": "rsi_reversion",
+        "value": 5486.67
     }
 ]
