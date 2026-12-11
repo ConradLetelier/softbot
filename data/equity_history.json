@@ -1563,5 +1563,35 @@
         "timestamp": "2026-12-11 01:11",
         "strategy": "rsi_reversion",
         "value": NaN
+    },
+    {
+        "timestamp": "2026-12-11 08:18",
+        "strategy": "bollinger_reversion",
+        "value": 5365.56
+    },
+    {
+        "timestamp": "2026-12-11 08:18",
+        "strategy": "sma_trend",
+        "value": 5261.19
+    },
+    {
+        "timestamp": "2026-12-11 08:18",
+        "strategy": "bollinger_reversion",
+        "value": 5363.21
+    },
+    {
+        "timestamp": "2026-12-11 08:18",
+        "strategy": "sma_trend",
+        "value": 5258.83
+    },
+    {
+        "timestamp": "2026-12-11 08:18",
+        "strategy": "sma_trend",
+        "value": 5257.03
+    },
+    {
+        "timestamp": "2026-12-11 08:18",
+        "strategy": "small_cap_volatility",
+        "value": 4805.75
     }
 ]
