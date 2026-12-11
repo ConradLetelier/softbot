@@ -39,7 +39,7 @@
         "positions": {}
     },
     "rsi_reversion": {
-        "cash": 2476.3082718712103,
+        "cash": NaN,
         "positions": {
             "FING-B.ST": {
                 "shares": 68,
@@ -47,23 +47,11 @@
                 "high_price": 14.619999885559082,
                 "buy_time": "2026-07-14 09:58"
             },
-            "BETCO.ST": {
-                "shares": 8,
-                "buy_price": 119.4000015258789,
-                "high_price": 119.4000015258789,
-                "buy_time": "2026-08-17 08:43"
-            },
             "ABB.ST": {
                 "shares": 1,
                 "buy_price": 859.7999877929688,
                 "high_price": 859.7999877929688,
                 "buy_time": "2026-10-21 13:30"
-            },
-            "SAND.ST": {
-                "shares": 2,
-                "buy_price": 333.8999938964844,
-                "high_price": 333.8999938964844,
-                "buy_time": "2026-11-18 16:58"
             }
         }
     },
