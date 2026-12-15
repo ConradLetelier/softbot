@@ -1593,5 +1593,10 @@
         "timestamp": "2026-12-11 08:18",
         "strategy": "small_cap_volatility",
         "value": 4805.75
+    },
+    {
+        "timestamp": "2026-12-15 13:07",
+        "strategy": "macd_momentum",
+        "value": 4443.05
     }
 ]
