@@ -7961,3 +7961,19 @@
 2026-12-16 07:50:46,868 [INFO] [*] Checking for live news...
 2026-12-16 07:50:51,101 [ERROR] HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: FING-B.ST"}}}
 2026-12-16 07:50:51,237 [ERROR] $FING-B.ST: No data found, symbol may be delisted
+2026-12-16 18:40:59,415 [INFO] [*] Loaded strategy: sma_trend
+2026-12-16 18:40:59,422 [INFO] [*] Loaded strategy: news_sentiment
+2026-12-16 18:40:59,423 [INFO] [*] Loaded strategy: rsi_reversion
+2026-12-16 18:40:59,424 [INFO] [*] Loaded strategy: bollinger_reversion
+2026-12-16 18:40:59,425 [INFO] [*] Loaded strategy: macd_momentum
+2026-12-16 18:40:59,425 [INFO] [*] Loaded strategy: small_cap_volatility
+2026-12-16 18:40:59,425 [INFO] [*] Starting daily technical analysis...
+2026-12-16 18:41:00,530 [INFO] [-] [macd_momentum] SOLD VOLV-B.ST
+2026-12-16 18:41:01,738 [INFO] [-] [sma_trend] SOLD ERIC-B.ST
+2026-12-16 18:41:02,387 [INFO] [-] [macd_momentum] SOLD ABB.ST
+2026-12-16 18:41:03,754 [ERROR] HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: FING-B.ST"}}}
+2026-12-16 18:41:03,933 [ERROR] $FING-B.ST: No data found, symbol may be delisted
+2026-12-16 18:41:04,192 [INFO] [*] Daily analysis complete.
+2026-12-16 18:41:04,192 [INFO] [*] Checking for live news...
+2026-12-16 18:41:09,209 [ERROR] HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: FING-B.ST"}}}
+2026-12-16 18:41:09,417 [ERROR] $FING-B.ST: No data found, symbol may be delisted

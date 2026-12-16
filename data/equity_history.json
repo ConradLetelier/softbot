@@ -1603,5 +1603,20 @@
         "timestamp": "2026-12-16 03:30",
         "strategy": "rsi_reversion",
         "value": NaN
+    },
+    {
+        "timestamp": "2026-12-16 18:41",
+        "strategy": "macd_momentum",
+        "value": 4394.34
+    },
+    {
+        "timestamp": "2026-12-16 18:41",
+        "strategy": "sma_trend",
+        "value": 5291.23
+    },
+    {
+        "timestamp": "2026-12-16 18:41",
+        "strategy": "macd_momentum",
+        "value": 4295.21
     }
 ]
