@@ -7930,3 +7930,21 @@
 2026-12-15 13:07:45,817 [INFO] [*] Checking for live news...
 2026-12-15 13:07:51,773 [ERROR] HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: FING-B.ST"}}}
 2026-12-15 13:07:52,059 [ERROR] $FING-B.ST: No data found, symbol may be delisted
+2026-12-16 03:30:09,976 [INFO] [*] Loaded strategy: sma_trend
+2026-12-16 03:30:09,982 [INFO] [*] Loaded strategy: news_sentiment
+2026-12-16 03:30:09,982 [INFO] [*] Loaded strategy: rsi_reversion
+2026-12-16 03:30:09,983 [INFO] [*] Loaded strategy: bollinger_reversion
+2026-12-16 03:30:09,984 [INFO] [*] Loaded strategy: macd_momentum
+2026-12-16 03:30:09,984 [INFO] [*] Loaded strategy: small_cap_volatility
+2026-12-16 03:30:09,984 [INFO] [*] Starting daily technical analysis...
+2026-12-16 03:30:14,036 [ERROR] HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: FING-B.ST"}}}
+2026-12-16 03:30:14,594 [ERROR] $FING-B.ST: No data found, symbol may be delisted
+2026-12-16 03:30:14,594 [ERROR] 
+1 Failed download:
+2026-12-16 03:30:14,595 [ERROR] ['FING-B.ST']: No data found, symbol may be delisted
+2026-12-16 03:30:14,598 [INFO] [-] [rsi_reversion] SOLD ABB.ST
+2026-12-16 03:30:16,905 [ERROR] HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: FING-B.ST"}}}
+2026-12-16 03:30:17,244 [ERROR] $FING-B.ST: No data found, symbol may be delisted
+2026-12-16 03:30:18,098 [INFO] [*] Daily analysis complete.
+2026-12-16 03:30:18,098 [INFO] [*] Checking for live news...
+2026-12-16 03:30:24,563 [ERROR] $FING-B.ST: No data found, symbol may be delisted
