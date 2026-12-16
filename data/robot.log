@@ -7977,3 +7977,18 @@
 2026-12-16 18:41:04,192 [INFO] [*] Checking for live news...
 2026-12-16 18:41:09,209 [ERROR] HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: FING-B.ST"}}}
 2026-12-16 18:41:09,417 [ERROR] $FING-B.ST: No data found, symbol may be delisted
+2026-12-16 23:18:15,218 [INFO] [*] Loaded strategy: sma_trend
+2026-12-16 23:18:15,227 [INFO] [*] Loaded strategy: news_sentiment
+2026-12-16 23:18:15,228 [INFO] [*] Loaded strategy: rsi_reversion
+2026-12-16 23:18:15,229 [INFO] [*] Loaded strategy: bollinger_reversion
+2026-12-16 23:18:15,229 [INFO] [*] Loaded strategy: macd_momentum
+2026-12-16 23:18:15,230 [INFO] [*] Loaded strategy: small_cap_volatility
+2026-12-16 23:18:15,230 [INFO] [*] Starting daily technical analysis...
+2026-12-16 23:18:16,317 [ERROR] [!] Error on SEB-A.ST (Daily): cannot convert float NaN to integer
+2026-12-16 23:18:16,733 [ERROR] [!] Error on HM-B.ST (Daily): cannot convert float NaN to integer
+2026-12-16 23:18:19,536 [ERROR] HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: FING-B.ST"}}}
+2026-12-16 23:18:19,914 [ERROR] $FING-B.ST: No data found, symbol may be delisted
+2026-12-16 23:18:20,667 [INFO] [*] Daily analysis complete.
+2026-12-16 23:18:20,667 [INFO] [*] Checking for live news...
+2026-12-16 23:18:25,786 [ERROR] HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: FING-B.ST"}}}
+2026-12-16 23:18:26,199 [ERROR] $FING-B.ST: No data found, symbol may be delisted
