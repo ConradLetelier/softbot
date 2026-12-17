@@ -1618,5 +1618,30 @@
         "timestamp": "2026-12-16 18:41",
         "strategy": "macd_momentum",
         "value": 4295.21
+    },
+    {
+        "timestamp": "2026-12-17 14:54",
+        "strategy": "sma_trend",
+        "value": 5283.56
+    },
+    {
+        "timestamp": "2026-12-17 14:54",
+        "strategy": "macd_momentum",
+        "value": 4417.7
+    },
+    {
+        "timestamp": "2026-12-17 14:54",
+        "strategy": "bollinger_reversion",
+        "value": 5319.45
+    },
+    {
+        "timestamp": "2026-12-17 14:54",
+        "strategy": "macd_momentum",
+        "value": 4416.0
+    },
+    {
+        "timestamp": "2026-12-17 14:54",
+        "strategy": "bollinger_reversion",
+        "value": 5317.55
     }
 ]

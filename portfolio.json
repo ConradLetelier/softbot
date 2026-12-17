@@ -1,6 +1,6 @@
 {
     "sma_trend": {
-        "cash": 2058.7273666381825,
+        "cash": 1110.01147787094,
         "positions": {
             "G5EN.ST": {
                 "shares": 15,
@@ -19,6 +19,12 @@
                 "buy_price": 48.900001525878906,
                 "high_price": 48.900001525878906,
                 "buy_time": "2026-11-03 15:53"
+            },
+            "ERIC-B.ST": {
+                "shares": 9,
+                "buy_price": 105.1500015258789,
+                "high_price": 105.1500015258789,
+                "buy_time": "2026-12-17 14:54"
             }
         }
     },
@@ -38,7 +44,7 @@
         }
     },
     "bollinger_reversion": {
-        "cash": 1092.7103556364777,
+        "cash": 1117.0538068693877,
         "positions": {
             "BETCO.ST": {
                 "shares": 17,
@@ -52,12 +58,6 @@
                 "high_price": 408.25,
                 "buy_time": "2026-11-20 16:45"
             },
-            "SKF-B.ST": {
-                "shares": 3,
-                "buy_price": 261.20001220703125,
-                "high_price": 261.20001220703125,
-                "buy_time": "2026-11-20 16:45"
-            },
             "SEB-A.ST": {
                 "shares": 4,
                 "buy_price": 205.0,
@@ -69,17 +69,35 @@
                 "buy_price": 171.6999969482422,
                 "high_price": 171.6999969482422,
                 "buy_time": "2026-12-11 08:18"
+            },
+            "SWED-A.ST": {
+                "shares": 2,
+                "buy_price": 378.6000061035156,
+                "high_price": 378.6000061035156,
+                "buy_time": "2026-12-17 14:54"
             }
         }
     },
     "macd_momentum": {
-        "cash": 3299.5189584386353,
+        "cash": 1781.3329339635377,
         "positions": {
             "SBB-B.ST": {
                 "shares": 458,
                 "buy_price": 2.1740000247955322,
                 "high_price": 2.1740000247955322,
                 "buy_time": "2026-11-23 19:54"
+            },
+            "ABB.ST": {
+                "shares": 1,
+                "buy_price": 834.4000244140625,
+                "high_price": 834.4000244140625,
+                "buy_time": "2026-12-17 14:54"
+            },
+            "SAND.ST": {
+                "shares": 2,
+                "buy_price": 340.0,
+                "high_price": 340.0,
+                "buy_time": "2026-12-17 14:54"
             }
         }
     },
