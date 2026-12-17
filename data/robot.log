@@ -8010,3 +8010,16 @@
 2026-12-17 14:54:30,520 [INFO] [*] Checking for live news...
 2026-12-17 14:54:36,201 [ERROR] HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: FING-B.ST"}}}
 2026-12-17 14:54:36,608 [ERROR] $FING-B.ST: No data found, symbol may be delisted
+2026-12-17 19:32:28,190 [INFO] [*] Loaded strategy: sma_trend
+2026-12-17 19:32:28,200 [INFO] [*] Loaded strategy: news_sentiment
+2026-12-17 19:32:28,201 [INFO] [*] Loaded strategy: rsi_reversion
+2026-12-17 19:32:28,202 [INFO] [*] Loaded strategy: bollinger_reversion
+2026-12-17 19:32:28,203 [INFO] [*] Loaded strategy: macd_momentum
+2026-12-17 19:32:28,204 [INFO] [*] Loaded strategy: small_cap_volatility
+2026-12-17 19:32:28,204 [INFO] [*] Starting daily technical analysis...
+2026-12-17 19:32:32,445 [ERROR] HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: FING-B.ST"}}}
+2026-12-17 19:32:32,720 [ERROR] $FING-B.ST: No data found, symbol may be delisted
+2026-12-17 19:32:33,225 [INFO] [*] Daily analysis complete.
+2026-12-17 19:32:33,225 [INFO] [*] Checking for live news...
+2026-12-17 19:32:38,011 [ERROR] HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: FING-B.ST"}}}
+2026-12-17 19:32:38,222 [ERROR] $FING-B.ST: No data found, symbol may be delisted
