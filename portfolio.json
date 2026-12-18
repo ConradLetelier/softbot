@@ -50,19 +50,13 @@
         }
     },
     "bollinger_reversion": {
-        "cash": 1117.0538068693877,
+        "cash": 1946.4750568693876,
         "positions": {
             "BETCO.ST": {
                 "shares": 17,
                 "buy_price": 57.900001525878906,
                 "high_price": 57.900001525878906,
                 "buy_time": "2026-11-19 17:06"
-            },
-            "INVE-B.ST": {
-                "shares": 2,
-                "buy_price": 408.25,
-                "high_price": 408.25,
-                "buy_time": "2026-11-20 16:45"
             },
             "SEB-A.ST": {
                 "shares": 4,

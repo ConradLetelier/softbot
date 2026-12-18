@@ -1648,5 +1648,10 @@
         "timestamp": "2026-12-18 14:44",
         "strategy": "sma_trend",
         "value": 5317.67
+    },
+    {
+        "timestamp": "2026-12-18 19:31",
+        "strategy": "bollinger_reversion",
+        "value": 5371.63
     }
 ]
