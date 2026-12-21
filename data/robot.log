@@ -8083,3 +8083,17 @@
 2026-12-21 17:38:36,793 [INFO] [*] Daily analysis complete.
 2026-12-21 17:38:36,793 [INFO] [*] Checking for live news...
 2026-12-21 17:38:42,029 [ERROR] $FING-B.ST: No data found, symbol may be delisted
+2026-12-21 23:23:33,910 [INFO] [*] Loaded strategy: sma_trend
+2026-12-21 23:23:33,917 [INFO] [*] Loaded strategy: news_sentiment
+2026-12-21 23:23:33,918 [INFO] [*] Loaded strategy: rsi_reversion
+2026-12-21 23:23:33,919 [INFO] [*] Loaded strategy: bollinger_reversion
+2026-12-21 23:23:33,920 [INFO] [*] Loaded strategy: macd_momentum
+2026-12-21 23:23:33,920 [INFO] [*] Loaded strategy: small_cap_volatility
+2026-12-21 23:23:33,920 [INFO] [*] Starting daily technical analysis...
+2026-12-21 23:23:34,570 [ERROR] [!] Error on SEB-A.ST (Daily): cannot convert float NaN to integer
+2026-12-21 23:23:34,878 [ERROR] [!] Error on HM-B.ST (Daily): cannot convert float NaN to integer
+2026-12-21 23:23:36,310 [ERROR] [!] Error on SWED-A.ST (Daily): cannot convert float NaN to integer
+2026-12-21 23:23:36,775 [ERROR] $FING-B.ST: No data found, symbol may be delisted
+2026-12-21 23:23:37,160 [INFO] [*] Daily analysis complete.
+2026-12-21 23:23:37,160 [INFO] [*] Checking for live news...
+2026-12-21 23:23:42,189 [ERROR] $FING-B.ST: No data found, symbol may be delisted
