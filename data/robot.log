@@ -8071,3 +8071,15 @@
 2026-12-18 20:55:09,536 [INFO] [*] Daily analysis complete.
 2026-12-18 20:55:09,536 [INFO] [*] Checking for live news...
 2026-12-18 20:55:13,801 [ERROR] $FING-B.ST: No data found, symbol may be delisted
+2026-12-21 17:38:32,142 [INFO] [*] Loaded strategy: sma_trend
+2026-12-21 17:38:32,148 [INFO] [*] Loaded strategy: news_sentiment
+2026-12-21 17:38:32,148 [INFO] [*] Loaded strategy: rsi_reversion
+2026-12-21 17:38:32,149 [INFO] [*] Loaded strategy: bollinger_reversion
+2026-12-21 17:38:32,149 [INFO] [*] Loaded strategy: macd_momentum
+2026-12-21 17:38:32,150 [INFO] [*] Loaded strategy: small_cap_volatility
+2026-12-21 17:38:32,150 [INFO] [*] Starting daily technical analysis...
+2026-12-21 17:38:33,118 [INFO] [+] [macd_momentum] BOUGHT 2 INVE-B.ST
+2026-12-21 17:38:36,073 [ERROR] $FING-B.ST: No data found, symbol may be delisted
+2026-12-21 17:38:36,793 [INFO] [*] Daily analysis complete.
+2026-12-21 17:38:36,793 [INFO] [*] Checking for live news...
+2026-12-21 17:38:42,029 [ERROR] $FING-B.ST: No data found, symbol may be delisted
