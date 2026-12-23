@@ -79,7 +79,7 @@
         }
     },
     "macd_momentum": {
-        "cash": 943.1427084386354,
+        "cash": 233.3727084386354,
         "positions": {
             "SBB-B.ST": {
                 "shares": 458,
@@ -104,6 +104,12 @@
                 "buy_price": 418.04998779296875,
                 "high_price": 418.04998779296875,
                 "buy_time": "2026-12-21 17:38"
+            },
+            "VOLV-B.ST": {
+                "shares": 2,
+                "buy_price": 354.0,
+                "high_price": 354.0,
+                "buy_time": "2026-12-23 15:33"
             }
         }
     },

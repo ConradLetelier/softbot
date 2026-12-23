@@ -8130,3 +8130,15 @@
 2026-12-22 21:47:50,609 [INFO] [*] Daily analysis complete.
 2026-12-22 21:47:50,609 [INFO] [*] Checking for live news...
 2026-12-22 21:47:55,397 [ERROR] $FING-B.ST: No data found, symbol may be delisted
+2026-12-23 15:33:31,939 [INFO] [*] Loaded strategy: sma_trend
+2026-12-23 15:33:31,947 [INFO] [*] Loaded strategy: news_sentiment
+2026-12-23 15:33:31,948 [INFO] [*] Loaded strategy: rsi_reversion
+2026-12-23 15:33:31,948 [INFO] [*] Loaded strategy: bollinger_reversion
+2026-12-23 15:33:31,949 [INFO] [*] Loaded strategy: macd_momentum
+2026-12-23 15:33:31,950 [INFO] [*] Loaded strategy: small_cap_volatility
+2026-12-23 15:33:31,950 [INFO] [*] Starting daily technical analysis...
+2026-12-23 15:33:33,386 [INFO] [+] [macd_momentum] BOUGHT 2 VOLV-B.ST
+2026-12-23 15:33:37,303 [ERROR] $FING-B.ST: No data found, symbol may be delisted
+2026-12-23 15:33:37,910 [INFO] [*] Daily analysis complete.
+2026-12-23 15:33:37,910 [INFO] [*] Checking for live news...
+2026-12-23 15:33:43,964 [ERROR] $FING-B.ST: No data found, symbol may be delisted
