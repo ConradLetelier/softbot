@@ -50,7 +50,7 @@
         }
     },
     "bollinger_reversion": {
-        "cash": 1946.4750568693876,
+        "cash": 3577.98603251636,
         "positions": {
             "BETCO.ST": {
                 "shares": 17,
@@ -58,23 +58,11 @@
                 "high_price": 57.900001525878906,
                 "buy_time": "2026-11-19 17:06"
             },
-            "SEB-A.ST": {
-                "shares": 4,
-                "buy_price": 205.0,
-                "high_price": 205.0,
-                "buy_time": "2026-12-11 08:18"
-            },
             "HM-B.ST": {
                 "shares": 5,
                 "buy_price": 171.6999969482422,
                 "high_price": 171.6999969482422,
                 "buy_time": "2026-12-11 08:18"
-            },
-            "SWED-A.ST": {
-                "shares": 2,
-                "buy_price": 378.6000061035156,
-                "high_price": 378.6000061035156,
-                "buy_time": "2026-12-17 14:54"
             }
         }
     },
